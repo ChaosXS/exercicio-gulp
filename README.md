@@ -6,10 +6,12 @@ Exercício relacionado à automação do front-end e ao processamento de estilos
 
 ## Como executar
 
-A execução ainda requer correção do `package.json`, que contém marcadores de conflito de merge, e implementação ou revisão do `gulpfile.js`, atualmente vazio. Após corrigir esses itens, valide a instalação e a tarefa Gulp.
+Com Node.js instalado, execute `npm ci` e `npm run build`. Use `npm run watch` para recompilar ao alterar `styles/`. Os estilos atuais são exemplos iniciais; o resultado pode ser vazio.
 
 ## Observações
 
-O repositório foi mantido como material de estudo; nenhuma correção do código foi feita nesta revisão.
+O repositório foi mantido como material de estudo; o conflito do manifesto foi resolvido e a tarefa de Sass implementada.
 
 Projeto de estudo. A execução ainda não foi validada nesta revisão.
+
+O manifesto JSON e a sintaxe do Gulpfile foram verificados. A compilação não foi executada porque as dependências não estavam disponíveis no ambiente de teste.
